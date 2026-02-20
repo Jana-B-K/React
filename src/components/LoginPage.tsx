@@ -1,7 +1,6 @@
 import { useState } from "react";
 import './LoginPage.css';
 import { Link, useNavigate } from "react-router-dom";
-import SignUp from "./SignUpPage";
 import { loginApi } from "../api/authService";
 import { useAuth } from "../context/AuthContext";
 interface LoginForm {

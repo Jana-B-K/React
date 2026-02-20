@@ -4,6 +4,7 @@ import { Routes, Route } from "react-router-dom"
 import ProtectedRoutes from "./components/ProtectedRoutes.tsx"
 import Dashboard from "./components/Dashboard.tsx"
 import Profile from "./components/Profile.tsx"
+import Layout from "./components/Layout.tsx"
 function App() {
 
   return (
@@ -12,8 +13,8 @@ function App() {
         <Route path="/" element={<Login />} />
         <Route path="/login" element={<Login />} />
         <Route path="/register" element={<SignUp />} />
-        <Route path="/dashboard" element={<ProtectedRoutes><Dashboard /></ProtectedRoutes>}/>
-        <Route path="/profile" element={<ProtectedRoutes><Profile /></ProtectedRoutes>}/>
+        <Route path="/dashboard" element={<ProtectedRoutes><Layout><Dashboard /></Layout></ProtectedRoutes>}/>
+        <Route path="/profile" element={<ProtectedRoutes><Layout><Profile /></Layout></ProtectedRoutes>}/>
 
       </Routes>
       

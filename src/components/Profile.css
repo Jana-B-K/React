@@ -1,0 +1,63 @@
+/* Center the page */
+.profile-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f4f7fb;
+  padding: 20px;
+}
+
+/* Card style */
+.profile-card {
+  background-color: #ffffff;
+  padding: 30px;
+  width: 450px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* Heading */
+.profile-card h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #333;
+}
+
+/* Table styling */
+.profile-card table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+/* Left column (labels) */
+.profile-card td:first-child {
+  font-weight: bold;
+  color: #555;
+  padding: 10px 0;
+}
+
+/* Right column (values) */
+.profile-card td:last-child {
+  text-align: right;
+  color: #333;
+}
+
+/* Row spacing */
+.profile-card tr {
+  border-bottom: 1px solid #eee;
+}
+
+/* Remove last border */
+.profile-card tr:last-child {
+  border-bottom: none;
+}
+
+/* Responsive */
+@media (max-width: 500px) {
+  .profile-card {
+    width: 100%;
+    padding: 20px;
+  }
+}
